@@ -5,4 +5,8 @@ __pycache__/
 runs/
 .env
 dataset/labels/*.cache
+dataset/raw/
+dataset/images/
 /yolo26n.pt
+/yolo11n.pt
+/yolov8*.pt

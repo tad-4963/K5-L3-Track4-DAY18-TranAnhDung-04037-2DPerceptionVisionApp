@@ -1,0 +1,22 @@
+=== RoadGuard · Kết quả đo trung thực trên tập TEST ===
+Weights       : models/final.pt
+Ngưỡng conf   : 0.15 (chốt trên val từ models/conf.txt)
+Kích thước    : imgsz=640, IoU>=0.5, device=0
+Tập test      : 31 ảnh | GT o_ga=33, GT vet_nut=19
+Tốc độ suy luận: 58.9 ms/ảnh
+
+Kết quả test: mAP50 = 0.2701, mAP50-95 = 0.1041
+  - Tổng thể (conf=0.15): Precision = 0.3864, Recall = 0.3269, F1 = 0.3542 (TP=17, FP=27, FN=35)
+  - Lớp o_ga (conf=0.15): Precision = 0.4688, Recall = 0.4545, F1 = 0.4615 (TP=15, FP=17, FN=18)
+  - Lớp vet_nut (conf=0.15): Precision = 0.1667, Recall = 0.1053, F1 = 0.1290 (TP=2, FP=10, FN=17)
+
+Số ảnh test có lỗi (FP+FN > 0): 25 / 31
+Các ảnh lỗi đã lưu tại docs/errors/:
+  - error_01_pothole_test_0270_jpg.rf.822af468de8fed77e01f.jpg (FP=5, FN=1)
+  - error_02_pothole_test_047_png_jpg.rf.eea95392d27d21c85.jpg (FP=1, FN=4)
+  - error_03_genova_test_iLphnlCaYfw_t08925.jpg (FP=3, FN=1)
+  - error_04_genova_test_iLphnlCaYfw_t20225.jpg (FP=1, FN=3)
+  - error_05_pothole_test_0162_jpg.rf.ed0e4831f8e4443c7019.jpg (FP=3, FN=1)
+  - error_06_pothole_test_0202_jpg.rf.48f0da351778a2070144.jpg (FP=3, FN=1)
+  - error_07_genova_test_iLphnlCaYfw_t13585.jpg (FP=2, FN=1)
+  - error_08_pothole_test_0553_jpg.rf.7dd55e5232b88584388d.jpg (FP=1, FN=2)
